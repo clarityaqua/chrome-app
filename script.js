@@ -165,7 +165,10 @@ let todos = JSON.parse(localStorage.getItem("todos")) || [];
 
 // 배경 색상 변경
 const random = Math.floor(Math.random() * 18);
-const random_2 = Math.floor(Math.random() * 18);
+let random_2 = Math.floor(Math.random() * 18);
+while (random_2 === random) {
+    random_2 = Math.floor(Math.random() * 18);
+}
 const first_color = colors[random];
 const second_color = colors[random_2];
 document.body.style.background = `linear-gradient(${first_color}, ${second_color})`;
