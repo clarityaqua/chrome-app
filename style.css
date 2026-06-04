@@ -1,0 +1,158 @@
+#todo_list {
+    display: none;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+
+}
+
+.app-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-top {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.app-bottom {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+#time {
+    font-size: 100px;
+    font-weight: 600;
+    color: white;
+}
+
+#greeting {
+    font-size: 25px;
+    color: white;
+}
+
+#weather {
+    color: white;
+    font-size: 15px;
+}
+
+#logout {
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#todo_list {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 400px;
+    min-height: 300px;
+    margin-top: 20px;
+}
+
+#todo_list h2 {
+    color: white;
+    margin-bottom: 16px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#new_todo {
+    background: transparent;
+    border: 3px solid white;
+    border-radius: 4px;
+    padding: 8px 12px;
+    color: white;
+    width: 93%;
+    margin-bottom: 8px;
+}
+
+#new_todo::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#add_todo {
+    display: block;
+    margin-left: auto;
+    width: auto;
+    background: transparent;
+    border: 3px solid white;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 30%;
+}
+
+#todos {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 12px;
+    color: white;
+}
+
+ul#todos, ul#todos li {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+#logout {
+    display: none;
+}
+
+#login_form {
+    display: flex;
+    gap: 8px;
+}
+
+#name {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 8px 12px;
+    color: white;
+}
+
+#name::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#login {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#todos li button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 8px;
+    opacity: 0.6;
+    vertical-align: middle;
+}
+
+#todos li button:hover {
+    opacity: 1;
+}

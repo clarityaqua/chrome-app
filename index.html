@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo-app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-top">
+        <div id="weather"></div>
+    </div>
+    <div class="app-main">
+        <div id ="time"></div>
+        <div id ="greeting"></div>
+        <div id ="login_form">
+            <input type="text" id="name" placeholder="이름을 입력해 주세요.">
+            <button id="login">Login</button>
+        </div>
+        <div id="todo_list">
+            <h2>Todo List</h2>
+            <input type="text" id="new_todo" placeholder="새로운 할 일을 입력하세요.">
+            <button id="add_todo">Add</button>
+            <ul id="todos"></ul>
+        </div>
+    </div>
+    <div class="app-bottom">
+        <button id="logout">Logout</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
